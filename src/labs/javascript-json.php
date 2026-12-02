@@ -56,7 +56,7 @@ start_page('JavaScript and JSON', 'Web Development Basics');
 <input type="hidden" id="comment-id" value="">
 <label for="author">Author</label><input id="author" name="author" value="Student" required>
 <label for="message">Comment</label><textarea id="message" name="message" required>Learning JavaScript and JSON.</textarea>
-<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><button type="submit" id="save-button">Add comment</button><button type="button" id="new-button">Start a new comment</button></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><button type="submit" id="save-button">Add comment</button></div>
 </form>
 <form id="search-form" class="panel">
 <label for="search">Search author or comment</label><div class="input-row"><input id="search" name="search" placeholder="Leave empty to show all"><button>Filter comments</button></div>
@@ -157,7 +157,6 @@ document.getElementById('search-form').addEventListener('submit', function(event
     event.preventDefault();
     sendRequest({action: 'list', search: searchInput.value});
 });
-document.getElementById('new-button').addEventListener('click', startNewComment);
 sendRequest({action: 'list', search: ''});
 </script>
 <?php end_page(); ?>
