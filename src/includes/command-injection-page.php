@@ -8,8 +8,8 @@ if (PHP_OS_FAMILY === 'Windows') {
 } else {
     $prefix = 'ping -c 4 -W 2 ';
 }
-
-// Intentionally vulnerable: input is added directly to a shell command.
+// Intentionally vulnerable: 
+// input is added directly to a shell command.
 switch ($mode) {
     case 'plain':
         $label = 'no quotes';
