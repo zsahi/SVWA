@@ -1,0 +1,3 @@
+HTTP basics
+Requests contain a method, path, headers, and sometimes a body.
+Query parameters appear after the ? in a URL.

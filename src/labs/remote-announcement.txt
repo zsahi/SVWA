@@ -1,0 +1,4 @@
+<?php
+echo '<p>Welcome to Student Notes.</p>';
+echo '<p>Use this page to review your class notes.</p>';
+?>

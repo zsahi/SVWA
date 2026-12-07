@@ -26,5 +26,7 @@ return [
  'File Upload'=>[
   ['unrestricted','File drop','Upload a file to the shared folder.'],
   ['mime','Image upload','Upload a JPEG or PNG image.'],
-  ['extension','Document upload','Upload a document attachment.']]
+  ['extension','Document upload','Upload a document attachment.']],
+ 'Path Traversal'=>[['path-traversal','Student notes','Read shared course notes.'],['path-traversal-suffix','Student notes v2','Read notes with an automatic .txt extension.'],['remote-file-include','File include','Read shared course notes.'],['path-traversal-upload','File upload','Upload a shared file.']],
+ 'Command Injection'=>[['ci','Ping ? no quotes','Ping a device with an unquoted argument.'],['ci-single','Ping ? single quotes','Ping a device with a single-quoted argument.'],['ci-double','Ping ? double quotes','Ping a device with a double-quoted argument.']]
 ];
